@@ -1,0 +1,14 @@
+{
+  "name": "smdag-experiment",
+  "version": "1.0.0",
+  "description": "Stratified Merkle DAG - On-chain Data Lineage Verification",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "experiment": "npx hardhat test test/experiment_benchmark.js --timeout 300000"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.28.6"
+  }
+}
