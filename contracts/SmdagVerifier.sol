@@ -133,7 +133,7 @@ contract SmdagVerifier {
         bytes32 _expectedParentCommitment
     ) external returns (bool) {
         // Step 1: 验证 child 的成员证明
-        bytes32 childRoot = _level == 0 ? rawRoot : (_childLevel == 1 ? procRoot : derivedRoot);
+        bytes32 childRoot = _childLevel == 0 ? rawRoot : (_childLevel == 1 ? procRoot : derivedRoot);
         if (!_verifyMerkleProof(_childLeafHash, _childIndex, _childSiblings, childRoot)) {
             return false;
         }
